@@ -1,0 +1,20 @@
+{
+  "id": "/",
+  "name": "Tech Mate – Teacher Lecture Monitoring",
+  "short_name": "Tech Mate",
+  "description": "Teacher lecture monitoring, classroom QR check-in, and punctuality analytics for Oriental College of Technology, Bhopal.",
+  "start_url": "/#/teacher/dashboard",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f7fb",
+  "theme_color": "#7566d3",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
